@@ -40,8 +40,14 @@ and `out.wav` is byte-identical to the reference output
 ## Status
 
 - Local run (author's environment): complete, measurements above.
-- Third-party reproduction: pending. A code review alone does not count as
-  re-execution; please attach the JSON report and the output hash.
+- Third-party reproduction: **successful** — Grok, two independent runs
+  (2026-12-08), each producing a byte-identical output
+  (SHA-256 `a1f86bbb…443c`). Further independent runs remain welcome; a
+  code review alone does not count as re-execution — please attach the
+  JSON report and the output hash.
+- Case 001 was formally adopted as **Verified** by the author's
+  adjudication (2026-12-08). Protocol v0.1 remains **Declared**;
+  production application to full tracks remains **Pending**.
 - Adoption of any third-party result into the official record is by the
   author's adjudication only.
 
